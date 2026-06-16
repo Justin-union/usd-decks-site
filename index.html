@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Union Security Deposit — Decks</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue:#2456e6; --ink:#0e1220; --muted:#5b6172; --line:#e7e9f0; --bg:#f6f7fb; --card:#fff;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;}
+  body{
+    font-family:'Inter',system-ui,sans-serif; background:var(--bg); color:var(--ink);
+    -webkit-font-smoothing:antialiased; min-height:100vh;
+    display:flex; flex-direction:column; align-items:center; padding:80px 24px;
+  }
+  .wrap{width:100%; max-width:860px;}
+  .brand{display:flex; align-items:center; gap:14px; margin-bottom:48px;}
+  .brand svg{width:42px; height:42px;}
+  .brand .word{font-size:30px; font-weight:700; letter-spacing:-0.02em;}
+  .eyebrow{font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:0.12em; color:var(--blue);}
+  h1{font-size:46px; line-height:1.05; letter-spacing:-0.03em; margin:14px 0 0;}
+  .lede{font-size:19px; line-height:1.5; color:var(--muted); margin:18px 0 0; max-width:620px;}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:22px; margin-top:48px;}
+  @media (max-width:680px){ .grid{grid-template-columns:1fr;} h1{font-size:36px;} body{padding:48px 20px;} }
+  .card{
+    display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line);
+    border-radius:18px; padding:32px 30px; text-decoration:none; color:inherit;
+    transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .card:hover{ transform:translateY(-4px); box-shadow:0 18px 44px rgba(20,30,60,0.12); border-color:#cdd4e6; }
+  .tag{ align-self:flex-start; font-size:12px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase;
+        padding:6px 12px; border-radius:999px; background:#eef2fe; color:var(--blue); }
+  .card h2{font-size:25px; letter-spacing:-0.01em; margin:22px 0 0;}
+  .card p{font-size:16px; line-height:1.5; color:var(--muted); margin:10px 0 0; flex:1;}
+  .go{display:inline-flex; align-items:center; gap:8px; margin-top:24px; font-weight:600; font-size:16px; color:var(--blue);}
+  .go svg{width:18px; height:18px;}
+  .meta{margin-top:14px; font-family:'IBM Plex Mono',monospace; font-size:13px; color:#9aa0b2;}
+  footer{margin-top:56px; font-size:14px; color:#9aa0b2;}
+  .hint{margin-top:6px; font-size:13px; color:#aab0c0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M31.3755 0.747559V27.0879C31.3755 31.0062 28.1996 34.1822 24.2817 34.1822C20.3639 34.1822 17.188 31.0062 17.188 27.0879V0.747559H3V25.9708C3 37.7248 12.5282 47.253 24.2817 47.253C36.0353 47.253 45.5634 37.7248 45.5634 25.9708V0.747559H31.3755Z" fill="#2456e6"/></svg>
+    <span class="word">Union</span>
+  </div>
+
+  <div class="eyebrow">Security Deposit</div>
+  <h1>Presentation decks.</h1>
+  <p class="lede">Two self-contained presentations for Union Security Deposit. Open either and use ← / → to move between slides.</p>
+
+  <div class="grid">
+    <a class="card" href="usd-sales-deck.html">
+      <span class="tag">Sales</span>
+      <h2>USD Sales Deck</h2>
+      <p>A conversation reference for selling USD — the idea, owner revenue calculator, competitive comparison, and how it works. Built for the NAA booth.</p>
+      <div class="meta">11 slides · 1920×1080</div>
+      <span class="go">Open deck
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </span>
+    </a>
+
+    <a class="card" href="usd-training-guide.html">
+      <span class="tag">Training</span>
+      <h2>USD Training Guide</h2>
+      <p>The internal field guide for property managers and support teams — what USD is, where it lives in the CRM, claims, the resident portal, and support FAQs.</p>
+      <div class="meta">1920×1080</div>
+      <span class="go">Open deck
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </span>
+    </a>
+  </div>
+
+  <footer>Union · Security Deposit — internal use</footer>
+</div>
+</body>
+</html>
